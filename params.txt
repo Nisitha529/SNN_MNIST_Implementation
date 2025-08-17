@@ -1,0 +1,4 @@
+scale = 128.0
+v_th = 256
+time_steps = 64
+layer_sizes = 784,30,30,30,10

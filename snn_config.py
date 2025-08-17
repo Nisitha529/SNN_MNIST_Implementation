@@ -1,0 +1,6 @@
+# SNN Configuration Parameters
+SCALE = 128.0
+V_TH = 256
+TIME_STEPS = 64
+LAYER_SIZES = [784, 30, 30, 30, 10]
+BIT_WIDTH = 16
